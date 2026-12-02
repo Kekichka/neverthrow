@@ -1,0 +1,6 @@
+
+C:\Users\home\neverthrow\src\_internals\utils.ts
+  64:47  warning  Arrow function has a complexity of 8. Maximum allowed is 5  complexity
+
+✖ 1 problem (0 errors, 1 warning)
+

@@ -1,0 +1,9 @@
+Processed 5 files (689ms) 
+
+1) _internals/error.ts > result.ts
+2) _internals/utils.ts > result-async.ts
+3) result-async.ts > index.ts
+4) result.ts > _internals/utils.ts > result-async.ts > index.ts
+5) result.ts > _internals/utils.ts > result-async.ts
+6) result.ts > _internals/utils.ts
+
